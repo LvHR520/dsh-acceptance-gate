@@ -12,6 +12,10 @@
 | 依赖 | DSH；Windows PowerShell |
 | 许可证 | MIT |
 
+![演示：假宿主调一次 pre-execute，验收脚本返回 1 就 deny，返回 0 就放行](docs/demo.gif)
+
+<sub>真实运行输出：用假 ctx 调 `tools/pre-execute` 钩子，判定逻辑就是 `index.js` 里那段。</sub>
+
 一个 DeepSeek Harness（DSH）插件：在工作区里的文件被 `present` 交付之前，自动跑一遍验收脚本；退出码非 0 就直接驳回这次交付，并把失败的断言原样丢回给模型。
 
 ## 它解决什么问题
